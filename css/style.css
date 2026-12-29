@@ -1,0 +1,157 @@
+/* Variables CSS pour le thème du site */
+:root {
+  --couleur-principale: #2e7d32;
+  --couleur-texte: #222222;
+  --couleur-fond: #ffffff;
+  --police: Arial, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: var(--police);
+  color: var(--couleur-texte);
+  background-color: var(--couleur-fond);
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+a {
+  color: var(--couleur-texte);
+}
+/* En-tête */
+.entete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border-bottom: 1px solid #dddddd;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--couleur-principale);
+  text-decoration: none;
+}
+.recherche {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.menu {
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* Méga-menu */
+.menu-categories {
+  position: relative;
+}
+.mega-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  min-width: 180px;
+  margin: 0;
+  padding: 12px;
+  list-style: none;
+  background-color: var(--couleur-fond);
+  border: 1px solid #dddddd;
+}
+.mega-menu li {
+  padding: 6px 0;
+}
+.menu-categories:hover .mega-menu,
+.menu-categories:focus-within .mega-menu {
+  display: block;
+}
+/* Carrousel */
+.carrousel {
+  display: flex;
+  gap: 16px;
+  padding: 0 0 12px;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+.carrousel li {
+  flex: 0 0 80%;
+  scroll-snap-align: start;
+}
+.carrousel a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  font-size: 1.5rem;
+  background-color: #e8f5e9;
+  border-radius: 12px;
+}
+/* Contenu */
+main {
+  padding: 16px;
+}
+/* Catégories */
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+/* Cartes produit */
+.produits {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  padding: 0;
+  list-style: none;
+}
+.carte {
+  height: 100%;
+  padding: 16px;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+}
+.carte img {
+  display: block;
+  margin: 0 auto;
+}
+.carte button {
+  width: 40px;
+  height: 40px;
+  font-size: 1.25rem;
+  color: var(--couleur-fond);
+  background-color: var(--couleur-principale);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+/* Pied de page */
+.pied {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  padding: 32px 16px;
+  border-top: 1px solid #dddddd;
+}
+.pied ul {
+  padding: 0;
+  list-style: none;
+  line-height: 2;
+}
+.pied h2 {
+  font-size: 1rem;
+}
+.droits {
+  width: 100%;
+  text-align: center;
+}
