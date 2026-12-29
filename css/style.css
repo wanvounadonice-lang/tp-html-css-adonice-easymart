@@ -73,3 +73,25 @@ a {
 .menu-categories:focus-within .mega-menu {
   display: block;
 }
+/* Carrousel */
+.carrousel {
+  display: flex;
+  gap: 16px;
+  padding: 0 0 12px;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+.carrousel li {
+  flex: 0 0 80%;
+  scroll-snap-align: start;
+}
+.carrousel a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  font-size: 1.5rem;
+  background-color: #e8f5e9;
+  border-radius: 12px;
+}
