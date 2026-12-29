@@ -155,3 +155,40 @@ main {
   width: 100%;
   text-align: center;
 }
+/* Panier et fiche produit (mobile) */
+.panier {
+  padding: 0;
+  list-style: none;
+}
+.ligne-panier {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #dddddd;
+}
+.fiche {
+  text-align: center;
+}
+/* Tablette : 768 px et plus */
+@media (min-width: 768px) {
+  .carrousel li {
+    flex-basis: 45%;
+  }
+
+  main {
+    padding: 32px;
+  }
+}
+/* Ordinateur : 1440 px et plus */
+@media (min-width: 1440px) {
+  main {
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+
+  .carrousel li {
+    flex-basis: 32%;
+  }
+}
