@@ -7,6 +7,29 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
+     <header class="entete">
+  <a class="logo" href="index.html">EasyMart</a>
 
+  <p class="localisation">10115 New York</p>
+  <form class="recherche" action="pages/categorie.html" role="search">
+  <label for="champ-recherche">Search</label>
+  <input type="search" id="champ-recherche" name="q" placeholder="Search by product name">
+  <button type="submit">OK</button>
+</form>
+<nav aria-label="Main navigation">
+  <ul class="menu">
+    <li class="menu-categories">
+      <a href="pages/categorie.html">Categories</a>
+      <ul class="mega-menu">
+        <li><a href="pages/categorie.html#cheese">Cheese</a></li>
+        <li><a href="pages/categorie.html#milk">Milk</a></li>
+        <li><a href="pages/categorie.html#eggs">Eggs</a></li>
+      </ul>
+    </li>
+    <li><a href="pages/panier.html">Cart</a></li>
+    <li><a href="#">Login</a></li>
+  </ul>
+</nav>
+</header>
   </body>
 </html>
