@@ -1,0 +1,22 @@
+:root {
+  --couleur-principale: #2e7d32;
+  --couleur-texte: #222222;
+  --couleur-fond: #ffffff;
+  --police: Arial, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: var(--police);
+  color: var(--couleur-texte);
+  background-color: var(--couleur-fond);
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+a {
+  color: var(--couleur-texte);
+}
