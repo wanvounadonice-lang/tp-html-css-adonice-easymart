@@ -1,7 +1,10 @@
 /* Variables CSS pour le thème du site */
 :root {
-  --couleur-principale: #2e7d32;
-  --couleur-texte: #222222;
+  --couleur-principale: #b5359a;
+  --couleur-orange: #f7541b;     
+  --couleur-texte: #111111;
+  --couleur-bordure: #dddddd;
+  --couleur-gris-clair: #f2f2f2;
   --couleur-fond: #ffffff;
   --police: Arial, sans-serif;
 }
@@ -183,11 +186,10 @@ main {
 }
 /* Ordinateur : 1440 px et plus */
 @media (min-width: 1440px) {
-  main {
-    max-width: 1280px;
-    margin: 0 auto;
-  }
-
+main {
+  max-width: 1336px;
+  margin: 0 auto;
+}
   .carrousel li {
     flex-basis: 32%;
   }
