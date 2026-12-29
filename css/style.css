@@ -1,3 +1,4 @@
+/* Variables CSS pour le thème du site */
 :root {
   --couleur-principale: #2e7d32;
   --couleur-texte: #222222;
@@ -19,4 +20,32 @@ img {
 }
 a {
   color: var(--couleur-texte);
+}
+/* En-tête */
+.entete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border-bottom: 1px solid #dddddd;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--couleur-principale);
+  text-decoration: none;
+}
+.recherche {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.menu {
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
