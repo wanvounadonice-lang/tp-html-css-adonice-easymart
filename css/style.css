@@ -49,3 +49,27 @@ a {
   padding: 0;
   list-style: none;
 }
+/* Méga-menu */
+.menu-categories {
+  position: relative;
+}
+.mega-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  min-width: 180px;
+  margin: 0;
+  padding: 12px;
+  list-style: none;
+  background-color: var(--couleur-fond);
+  border: 1px solid #dddddd;
+}
+.mega-menu li {
+  padding: 6px 0;
+}
+.menu-categories:hover .mega-menu,
+.menu-categories:focus-within .mega-menu {
+  display: block;
+}
