@@ -1,113 +1,210 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>EasyMart - Home</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <header class="entete">
-      <a class="logo" href="index.html">EasyMart</a>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EasyMart - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">EasyMart</a>
+    <p class="localisation">10115 New York</p>
+    <form class="recherche" action="pages/categorie.html" role="search">
+      <label for="champ-recherche">Search</label>
+      <input type="search" id="champ-recherche" name="q" placeholder="Search by">
+      <button type="submit">OK</button>
+    </form>
+    <nav aria-label="Main navigation">
+      <ul class="menu">
+        <li class="menu-categories">
+          <a href="pages/categorie.html">Categories</a>
+          <ul class="mega-menu">
+            <li><a href="pages/categorie.html#cheese">Cheese</a></li>
+            <li><a href="pages/categorie.html#milk">Milk</a></li>
+            <li><a href="pages/categorie.html#eggs">Eggs</a></li>
+          </ul>
+        </li>
+        <li><a class="bouton-panier" href="pages/panier.html"><span class="badge">14</span> Cart</a></li>
+        <li><a class="bouton-login" href="#">Login</a></li>
+      </ul>
+    </nav>
+  </header>
 
-      <p class="localisation">10115 New York</p>
-      <form class="recherche" action="pages/categorie.html" role="search">
-        <label for="champ-recherche">Search</label>
-        <input
-          type="search"
-          id="champ-recherche"
-          name="q"
-          placeholder="Search by product name"
-        />
-        <button type="submit">OK</button>
-      </form>
-      <nav aria-label="Main navigation">
-        <ul class="menu">
-          <li class="menu-categories">
-            <a href="pages/categorie.html">Categories</a>
-            <ul class="mega-menu">
-              <li><a href="pages/categorie.html#cheese">Cheese</a></li>
-              <li><a href="pages/categorie.html#milk">Milk</a></li>
-              <li><a href="pages/categorie.html#eggs">Eggs</a></li>
-            </ul>
-          </li>
-          <li><a href="pages/panier.html">Cart</a></li>
-          <li><a href="#">Login</a></li>
-        </ul>
-      </nav>
-    </header>
-    <main>
-      <h1>Welcome to EasyMart</h1>
+  <main>
+    <h1 class="cache">Welcome to EasyMart</h1>
+    <section aria-labelledby="titre-offres">
+      <h2 class="cache" id="titre-offres">Offers</h2>
+      <ul class="bannieres"><li></li><li></li><li></li></ul>
+      <ul class="bannieres rangee-2"><li></li><li></li><li></li></ul>
+    </section>
 
-      <section aria-labelledby="titre-offres">
-        <h2 id="titre-offres">Offers</h2>
-        <ul class="carrousel">
-          <li><a href="pages/categorie.html">Fresh fruits offer</a></li>
-          <li><a href="pages/categorie.html#milk">Dairy offer</a></li>
-          <li><a href="pages/categorie.html#cheese">Cheese offer</a></li>
-        </ul>
-      </section>
-      <nav aria-label="Product categories">
-        <ul class="categories">
-          <li><a href="pages/categorie.html">Bread</a></li>
-          <li><a href="pages/categorie.html#cheese">Cheese</a></li>
-          <li><a href="pages/categorie.html">Alcohol</a></li>
-          <li><a href="pages/categorie.html">Yogurt</a></li>
-          <li><a href="pages/categorie.html">Fruits</a></li>
-        </ul>
-      </nav>
-      <section aria-labelledby="titre-best">
+    <nav aria-label="Product categories">
+      <ul class="categories">
+        <li><a href="pages/categorie.html">Bread</a></li>
+        <li><a href="pages/categorie.html#cheese">Cheese</a></li>
+        <li><a href="pages/categorie.html">Alcohol</a></li>
+        <li><a href="pages/categorie.html">Yogurt</a></li>
+        <li><a href="pages/categorie.html">Fruits</a></li>
+        <li><a href="pages/categorie.html">Watermelon</a></li>
+        <li><a href="pages/categorie.html">Snacks</a></li>
+        <li><a href="pages/categorie.html">Cake</a></li>
+        <li><a href="pages/categorie.html">Candy</a></li>
+        <li><a href="pages/categorie.html">Vegetables</a></li>
+        <li><a href="pages/categorie.html">Fruits</a></li>
+        <li><a href="pages/categorie.html">Cans</a></li>
+      </ul>
+    </nav>
+
+    <section aria-labelledby="titre-best">
+      <div class="titre-section">
         <h2 id="titre-best">Best Seller</h2>
-        <ul class="produits">
-          <li>
-            <article class="carte">
-              <img
-                src="images/orange.png"
-                alt="Two whole oranges and a cut half"
-                width="200"
-                height="200"
-              />
-              <h3><a href="pages/produit.html">Oranges</a></h3>
-              <p>$2.71/lb</p>
-              <p><strong>$99.99</strong> <del>$99.99</del></p>
-              <button type="button" aria-label="Add Oranges to cart">+</button>
-            </article>
-          </li>
-        </ul>
-      </section>
-      <section aria-labelledby="titre-trending">
-        <h2 id="titre-trending">Trending Store Favorites</h2>
-        <ul class="produits">
-          <li>
-            <article class="carte">
-              <img
-                src="images/orange.png"
-                alt="Two whole oranges and a cut half"
-                width="200"
-                height="200"
-              />
-              <h3><a href="pages/produit.html">Oranges</a></h3>
-              <p>$2.71/lb</p>
-              <p><strong>$99.99</strong> <del>$99.99</del></p>
-              <button type="button" aria-label="Add Oranges to cart">+</button>
-            </article>
-          </li>
-        </ul>
-      </section>
-    </main>
-    <footer class="pied">
-      <a class="logo" href="index.html">EasyMart</a>
+        <div class="actions">
+          <a class="voir-tout" href="pages/categorie.html">View All (+40) →</a>
+          <span class="fleches" aria-hidden="true"><span>‹</span><span>›</span></span>
+        </div>
+      </div>
+      <ul class="produits rose">
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><button type="button" aria-label="Add Oranges to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/fraises.png" alt="Strawberries" width="200" height="200"><button type="button" aria-label="Add Strawberries to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><button type="button" aria-label="Add Oranges to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/citron-vert.png" alt="Limes" width="200" height="200"><button type="button" aria-label="Add Limes to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><button type="button" aria-label="Add Oranges to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+      </ul>
+    </section>
 
-      <div class="pied-colonne">
-        <h2>About</h2>
-        <ul>
-          <li><a href="#">About Us</a></li>
-          <li><a href="#">Our Branches</a></li>
-          <li><a href="#">Changelog</a></li>
+    <section aria-labelledby="titre-trending">
+      <div class="titre-section">
+        <h2 id="titre-trending">Trending Store Favorites</h2>
+        <a class="voir-tout" href="pages/categorie.html">View All →</a>
+      </div>
+      <div class="filtres">
+        <ul class="pastilles">
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
+          <li><a class="actif" href="pages/categorie.html">Fresh bakery</a></li>
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
+        </ul>
+        <span class="fleches" aria-hidden="true"><span>‹</span><span>›</span></span>
+      </div>
+      <ul class="produits">
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><button type="button" aria-label="Add Oranges to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><button type="button" aria-label="Add Oranges to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><button type="button" aria-label="Add Oranges to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><button type="button" aria-label="Add Oranges to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><button type="button" aria-label="Add Oranges to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+      </ul>
+    </section>
+
+    <section class="selection" aria-labelledby="titre-selection">
+      <ul class="produits">
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><span class="coche" aria-hidden="true">✓</span>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><span class="coche" aria-hidden="true">✓</span>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><span class="coche" aria-hidden="true">✓</span>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+      </ul>
+      <div class="selection-texte">
+        <p class="offre">Get 10% OFF On Your First Order</p>
+        <h2 id="titre-selection">Order Now Your Grocery!</h2>
+        <ul class="pastilles">
+          <li><a href="pages/categorie.html">Beef</a></li>
+          <li><a href="pages/categorie.html">Rice</a></li>
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
+          <li><a href="pages/categorie.html">Fresh bakery</a></li>
         </ul>
       </div>
+    </section>
 
-      <p class="droits">All rights reserved &copy; 2024 EmaStudio</p>
-    </footer>
-  </body>
+    <section aria-labelledby="titre-favoris">
+      <div class="favoris-haut">
+        <div>
+          <h2 id="titre-favoris">Trending Store Favorites</h2>
+          <ul class="pastilles">
+            <li><a href="pages/categorie.html">Beef</a></li>
+            <li><a href="pages/categorie.html">Rice</a></li>
+            <li><a class="actif" href="pages/categorie.html">Fresh bakery</a></li>
+            <li><a href="pages/categorie.html">Fresh bakery</a></li>
+            <li><a href="pages/categorie.html">Fresh bakery</a></li>
+            <li><a href="pages/categorie.html">Fresh bakery</a></li>
+            <li><a href="pages/categorie.html">Fresh bakery</a></li>
+            <li><a href="pages/categorie.html">Fresh bakery</a></li>
+            <li><a href="pages/categorie.html">Fresh bakery</a></li>
+            <li><a href="pages/categorie.html">Fresh bakery</a></li>
+            <li><a href="pages/categorie.html">Fresh bakery</a></li>
+          </ul>
+        </div>
+        <aside class="fraicheur">
+          <p>Freshness Guarantee</p>
+          <p class="grand">Weekly sold 1k+</p>
+          <a href="pages/categorie.html">View More →</a>
+        </aside>
+      </div>
+      <ul class="produits">
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><button type="button" aria-label="Add Oranges to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><button type="button" aria-label="Add Oranges to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><button type="button" aria-label="Add Oranges to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><button type="button" aria-label="Add Oranges to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200"><button type="button" aria-label="Add Oranges to cart">+</button>
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+      </ul>
+    </section>
+
+    <section class="promo" aria-labelledby="titre-promo">
+      <ul class="produits">
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200">
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200">
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+        <li><article class="carte"><img src="images/orange.png" alt="Oranges" width="200" height="200">
+          <h3><a href="pages/produit.html">This is product a</a></h3><p>$2.71/lb</p><p><strong>$99.99</strong> <del>$99.99</del></p><p class="stock"><span>12 Left</span> <span>12 Left</span></p></article></li>
+      </ul>
+      <div class="promo-texte">
+        <p class="offre">Get 10% OFF On Your First Order</p>
+        <h2 id="titre-promo">Order Now Your Grocery!</h2>
+        <ul class="chiffres">
+          <li><strong>1k+</strong> Items</li>
+          <li><strong>20</strong> Minutes</li>
+          <li><strong>30%</strong> Up to offers</li>
+        </ul>
+        <a class="bouton-violet" href="pages/categorie.html">Order Now ›</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <a class="logo logo-seul" href="index.html" aria-label="EasyMart"></a>
+    <div><h2>About</h2><ul><li><a href="#">About Us</a></li><li><a href="#">Our Branches</a></li><li><a href="#">Changelog</a></li></ul></div>
+    <div><h2>Quick Links</h2><ul><li><a href="#">FAQs</a></li><li><a href="#">Recipes</a></li><li><a href="#">Contact Us</a></li></ul></div>
+    <div><h2>Help &amp; Support</h2><ul><li><a href="#">Terms of Privacy</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Security</a></li></ul></div>
+    <div><h2>Company</h2><ul><li><a href="#">Blog</a></li><li><a href="#">Contact</a></li></ul></div>
+    <div><h2>Social</h2><ul><li><a href="#">Facebook</a></li><li><a href="#">Instagram</a></li><li><a href="#">Twitter</a></li></ul></div>
+    <p class="droits">All rights reserved. &copy; 2024 EmaStudio</p>
+  </footer>
+</body>
 </html>
